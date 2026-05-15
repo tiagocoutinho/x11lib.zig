@@ -1,0 +1,16 @@
+.{
+    .name = .basic_demo,
+    .version = "0.0.0",
+    .fingerprint = 0x825493cb2db13d9c,
+    .minimum_zig_version = "0.16.0",
+    .dependencies = .{
+        .x11lib = .{
+            .path = "../..",
+        }
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "main.zig",
+    },
+}

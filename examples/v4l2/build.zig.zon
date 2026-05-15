@@ -1,0 +1,20 @@
+.{
+    .name = .v4l2_demo,
+    .version = "0.0.0",
+    .fingerprint = 0x2cd62be7064215fe,
+    .minimum_zig_version = "0.16.0",
+    .dependencies = .{
+        .v4l2 = .{
+            .url = "git+https://codeberg.org/tiagocoutinho/v4l2.zig.git?ref=zig-0.16#d33ce3e6f71fea63286f1d8769c276e6b0aa7168",
+            .hash = "v4l2-0.0.1-xlMLKYqNAgB2ULsA8AwNHR5VhtZCGx2fRQmLiE7AyQsS",
+        },
+        .x11lib = .{
+            .path = "../..",
+        }
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "main.zig",
+    },
+}
